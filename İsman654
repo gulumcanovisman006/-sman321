@@ -1,0 +1,12 @@
+import json
+
+def d2j(d):
+    print(json.dumps(d, indent=4))
+
+x = {
+    "ad": "İsmayıl ",
+    "yas": 16,
+    "seher": "Quba"
+}
+
+d2j(x)
